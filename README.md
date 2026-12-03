@@ -95,6 +95,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0622-design-circular-queue](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
@@ -128,6 +129,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0649-dota2-senate) |
 ## Sliding Window
 |  |
@@ -180,6 +182,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0125-valid-palindrome](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0696-count-binary-substrings](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0696-count-binary-substrings) |
 ## Sorting
 |  |
@@ -188,6 +191,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0049-group-anagrams](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0242-valid-anagram) |
+| [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -210,4 +214,8 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
