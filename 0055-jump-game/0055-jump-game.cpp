@@ -7,6 +7,11 @@ public:
                 return false;
             }
             maxreach=max(maxreach, i+nums[i]);
+
+            //return true if the last index is reachable
+            if(maxreach>=nums.size()-1){
+                return true;
+            }
         }
         return true;
     }
