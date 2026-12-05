@@ -90,6 +90,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0035-search-insert-position](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
@@ -130,6 +131,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0649-dota2-senate) |
 | [0860-lemonade-change](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0860-lemonade-change) |
@@ -198,6 +200,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
 |  |
