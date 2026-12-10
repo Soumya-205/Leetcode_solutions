@@ -96,6 +96,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0057-insert-interval](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0057-insert-interval) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0135-candy) |
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
@@ -137,6 +138,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | ------- |
 | [0011-container-with-most-water](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0649-dota2-senate) |
