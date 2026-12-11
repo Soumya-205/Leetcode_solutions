@@ -108,6 +108,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0875-koko-eating-bananas](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Soumya-205/Leetcode_solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Linked List
@@ -170,6 +171,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0374-guess-number-higher-or-lower](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0875-koko-eating-bananas](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 ## Prefix Sum
 |  |
 | ------- |
