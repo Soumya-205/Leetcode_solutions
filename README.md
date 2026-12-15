@@ -101,6 +101,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0135-candy](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0135-candy) |
 | [0162-find-peak-element](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
@@ -185,6 +186,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Interactive
 |  |
