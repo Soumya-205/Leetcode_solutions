@@ -106,6 +106,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0238-product-of-array-except-self](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
+| [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0622-design-circular-queue](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0622-design-circular-queue) |
@@ -150,6 +151,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0045-jump-game-ii](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0135-candy) |
+| [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0649-dota2-senate) |
@@ -181,6 +183,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0162-find-peak-element](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0374-guess-number-higher-or-lower) |
+| [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
@@ -191,6 +194,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Interactive
 |  |
@@ -234,6 +238,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0053-maximum-subarray](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 ## Divide and Conquer
