@@ -119,6 +119,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Soumya-205/Leetcode_solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Linked List
@@ -191,6 +192,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -234,6 +236,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0242-valid-anagram](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 ## Dynamic Programming
 |  |
 | ------- |
