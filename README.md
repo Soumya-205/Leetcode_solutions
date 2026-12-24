@@ -115,6 +115,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0560-subarray-sum-equals-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0641-design-circular-deque) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -167,12 +168,14 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Monotonic Queue
 |  |
@@ -192,6 +195,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0374-guess-number-higher-or-lower](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0410-split-array-largest-sum) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
@@ -231,6 +235,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0696-count-binary-substrings](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0696-count-binary-substrings) |
 ## Sorting
 |  |
@@ -243,6 +248,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
+| [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Soumya-205/Leetcode_solutions/tree/master/1552-magnetic-force-between-two-balls) |
 ## Dynamic Programming
 |  |
