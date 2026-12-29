@@ -149,6 +149,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0125-valid-palindrome](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0696-count-binary-substrings) |
@@ -171,6 +172,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0003-longest-substring-without-repeating-characters](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0567-permutation-in-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -231,6 +233,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0217-contains-duplicate](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0567-permutation-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -241,6 +244,7 @@ Consistently solve **3 LeetCode problems per day** while strengthening problem-s
 | [0283-move-zeroes](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0696-count-binary-substrings](https://github.com/Soumya-205/Leetcode_solutions/tree/master/0696-count-binary-substrings) |
 ## Sorting
